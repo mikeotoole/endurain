@@ -62,7 +62,7 @@ function onSubmit(): void {
         <input
           id="strava-client-id"
           v-model="clientId"
-          type="number"
+          type="text"
           inputmode="numeric"
           :placeholder="t('settings.integrations.strava.clientIdPlaceholder')"
           :disabled="pending"
